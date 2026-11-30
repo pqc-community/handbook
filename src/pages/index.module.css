@@ -1,9 +1,20 @@
 /* Homepage. Colors come from Infima variables and the --pqc-* variables in
    src/css/custom.css; nothing here is a raw color value. */
 
-/* Hero: the site name as a small label, the plan promise as the heading, one paragraph
-   on why and what the work is, and a quiet line on scope. No buttons: the two ways in
-   follow as cards. */
+/* Hero: two columns. On the left, the site name as a small label, the plan promise as
+   the heading, one paragraph on why and what the work is, the two ways in as two equal
+   buttons, and four checkable facts. On the right, the situations readers arrive with, so
+   a first action is on the first screen. The hero is Deep Teal in both themes. */
+.heroGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 2.5rem;
+  align-items: start;
+}
+
+.heroMain {
+  min-width: 0;
+}
 .hero {
   background-color: var(--pqc-deep-teal);
   color: var(--pqc-surface-light);
@@ -35,12 +46,114 @@
   margin-bottom: 1.25rem;
 }
 
-.heroLimit {
+/* The two ways in: same size, weight, and color, so neither reads as the default. */
+.heroActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.heroButton {
+  border: 2px solid var(--ifm-color-primary);
+  color: var(--pqc-surface-light);
+  background-color: color-mix(in srgb, var(--ifm-color-primary) 14%, transparent);
+}
+
+.heroButton:hover,
+.heroButton:focus-visible {
+  background-color: var(--ifm-color-primary);
+  color: var(--pqc-deep-teal);
+  text-decoration: none;
+}
+
+.heroButton:focus-visible,
+.start:focus-visible {
+  outline: 2px solid var(--pqc-surface-light);
+  outline-offset: 2px;
+}
+
+.facts {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.25rem;
   font-size: 0.9rem;
-  max-width: 46rem;
-  margin-bottom: 0;
-  padding-left: 0.75rem;
-  border-left: 2px solid var(--ifm-color-primary);
+}
+
+.facts li {
+  position: relative;
+  padding-left: 1.1rem;
+}
+
+.facts li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: var(--ifm-color-primary);
+  font-weight: 700;
+}
+
+/* Start from what brought you here: one linked row per situation, the situation in bold
+   and one line under it saying what happens next. */
+.starts {
+  min-width: 0;
+  border: 1px solid color-mix(in srgb, var(--ifm-color-primary) 45%, transparent);
+  border-radius: var(--ifm-card-border-radius);
+  padding: 1rem 1.1rem 0.5rem;
+  background-color: color-mix(in srgb, var(--pqc-deep-teal) 70%, var(--ifm-color-black));
+}
+
+.startsTitle {
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ifm-color-primary);
+  margin-bottom: 0.4rem;
+}
+
+.starts ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.starts li + li {
+  border-top: 1px solid color-mix(in srgb, var(--pqc-surface-light) 15%, transparent);
+}
+
+.start {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  padding: 0.6rem 1.5rem 0.6rem 0;
+  color: var(--pqc-surface-light);
+}
+
+.start::after {
+  content: '→';
+  position: absolute;
+  top: 0.6rem;
+  right: 0.2rem;
+  color: var(--ifm-color-primary);
+}
+
+.start:hover,
+.start:focus-visible {
+  color: var(--ifm-color-primary);
+  text-decoration: none;
+}
+
+.startLabel {
+  font-weight: 600;
+}
+
+.startNote {
+  font-size: 0.85rem;
   opacity: 0.85;
 }
 
@@ -161,32 +274,6 @@
   font-size: 0.9rem;
 }
 
-/* Why you might be here: one row per situation, the situation then where to go */
-.situations {
-  list-style: none;
-  margin: 0.75rem 0 0;
-  padding: 0;
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  column-gap: 2rem;
-}
-
-.situations li {
-  padding: 0.75rem 0;
-  border-top: 1px solid var(--ifm-color-emphasis-300);
-}
-
-.situationWhen {
-  margin: 0;
-  font-weight: 700;
-  color: var(--ifm-heading-color);
-}
-
-.situationThen {
-  margin: 0;
-  font-size: 0.95rem;
-}
-
 /* Reference and news: four compact cards that name what each section holds, in two
    rows of two where four across would be too narrow */
 .refGrid {
@@ -208,15 +295,18 @@
 /* Light theme: Deep Teal headings and card titles instead of body gray */
 [data-theme='light'] .section h2,
 [data-theme='light'] .boxTitle,
-[data-theme='light'] .choiceTitle a,
-[data-theme='light'] .situationWhen {
+[data-theme='light'] .choiceTitle a {
   color: var(--pqc-deep-teal);
 }
 
 /* Narrow screens */
 @media screen and (max-width: 996px) {
-  .choices,
-  .situations {
+  .heroGrid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+  }
+
+  .choices {
     grid-template-columns: minmax(0, 1fr);
   }
 

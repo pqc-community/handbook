@@ -15,44 +15,49 @@ const firstLessons = [
   {title: 'Quantum threat', to: '/learn/quantum-threat/'},
 ];
 
-// Why people arrive, each with where to go. Keep it to six lines; the questions and
-// outcomes themselves live only on Which plan you need.
-const situations: {when: string; then: string; to: string; link: string}[] = [
+// What the handbook is and is not, shown beside the hero's two ways in. Keep each line a
+// fact a reader can check; the About-style questions (who maintains it) belong elsewhere.
+const facts = [
+  'Free and open source (CC BY-SA)',
+  'No product, sign-up, or advertising',
+  'Built mainly from national authorities’ and standards bodies’ publications',
+  'Not a formal risk assessment',
+];
+
+// Why people arrive, each with where to go and one line under it. Keep it to six rows;
+// the questions and outcomes themselves live only on Which plan you need. The regulated
+// row keeps its exclusion, and the customer row keeps the four questions first: reader
+// tests without them sent a small firm and a supplier the wrong way (reader-journey.md).
+const starts: {label: string; note: string; to: string}[] = [
   {
-    when: 'Someone asked whether you are “ready for quantum”, or whether you need to do anything',
-    then: 'Answer the four questions. Many organizations need only the core actions.',
+    label: 'Our board, or someone else, asked whether we are “ready for quantum”',
+    note: 'Four questions tell you which plan you need.',
     to: '/plan/',
-    link: 'Which plan you need',
   },
   {
-    when: 'Your board wants a plan',
-    then: 'Answer the four questions to find which plan you need, and give the board the register; a full program also reports with the progress report.',
-    to: '/plan/',
-    link: 'Which plan you need',
-  },
-  {
-    when: 'Customers are sending post-quantum questionnaires',
-    then: 'Answer the four questions, then start your register and answer from it with the dates you can stand behind and what is still unknown.',
+    label: 'Customers are sending us post-quantum questionnaires',
+    note: 'Answer the four questions first, then answer customers from your register.',
     to: '/plan/program/suppliers/#6-answer-your-own-customers-consistently',
-    link: 'Answer your customers',
   },
   {
-    when: 'You run critical national infrastructure, or a service whose security a sector regulator oversees',
-    then: "Bring in specialist advice and speak to your sector regulator; a professional body, a data protection authority, or a governance-only regulator does not count. Take the program's first moves meanwhile; they only gather facts.",
+    label: 'We make devices or firmware that check signatures',
+    note: 'Start with the firmware and secure boot card, then the four questions.',
+    to: '/technology-options/firmware-secure-boot/',
+  },
+  {
+    label: 'We run critical national infrastructure or a service a sector regulator oversees',
+    note: 'Specialist advice and your regulator come first. A professional body or data protection authority alone does not count.',
     to: '/plan/#your-plan',
-    link: 'Your plan',
   },
   {
-    when: 'You need the card for a technology, such as VPN, TLS, or SSH',
-    then: 'Each card gives the job it does, its post-quantum status, and what to ask.',
-    to: '/technology-options/',
-    link: 'Technology options',
+    label: 'This is new to me',
+    note: 'Ten short lessons, with no mathematics assumed.',
+    to: '/learn/',
   },
   {
-    when: 'You need the dates that apply to you',
-    then: 'Each authority’s dates are listed with the audience it names.',
+    label: 'I need the dates that apply to us',
+    note: 'Each authority’s dates, with the audience it names.',
     to: '/plan/#which-dates-apply-to-you',
-    link: 'Which dates apply to you',
   },
 ];
 
@@ -91,21 +96,52 @@ function Box({node, className}: {node: Node; className?: string}) {
   );
 }
 
+// Two columns: the claim, the two ways in and the facts on the left; the situations
+// readers arrive with on the right, so a first action is on the first screen.
 function Hero() {
   const {siteConfig} = useDocusaurusContext();
   return (
     <header className={styles.hero}>
-      <div className="container">
-        <p className={styles.heroLabel}>{siteConfig.title}</p>
-        <Heading as="h1" className={styles.heroTitle}>
-          Every organization needs a post-quantum migration plan.
-        </Heading>
-        <p className={styles.heroLead}>
-          A future quantum computer could break the public-key cryptography in use today. For many organizations,
-          suppliers make the changes and the plan is a short list of core actions. Some also need a migration
-          program. This handbook helps you work out which plan you need.
-        </p>
-        <p className={styles.heroLimit}>The guidance is vendor-neutral and is not a formal risk assessment.</p>
+      <div className={`container ${styles.heroGrid}`}>
+        <div className={styles.heroMain}>
+          <p className={styles.heroLabel}>{siteConfig.title}</p>
+          <Heading as="h1" className={styles.heroTitle}>
+            Every organization needs a post-quantum migration plan.
+          </Heading>
+          <p className={styles.heroLead}>
+            A future quantum computer could break the public-key cryptography in use today. For many organizations,
+            suppliers make the changes and the plan is a short list of core actions. Some also need a migration
+            program.
+          </p>
+          <div className={styles.heroActions}>
+            <Link className={`button button--lg ${styles.heroButton}`} to="/plan/">
+              Find which plan you need
+            </Link>
+            <Link className={`button button--lg ${styles.heroButton}`} to="/learn/">
+              Learn the basics
+            </Link>
+          </div>
+          <ul className={styles.facts}>
+            {facts.map((fact) => (
+              <li key={fact}>{fact}</li>
+            ))}
+          </ul>
+        </div>
+        <nav className={styles.starts} aria-labelledby="start-from">
+          <p className={styles.startsTitle} id="start-from">
+            Start from what brought you here
+          </p>
+          <ul>
+            {starts.map((s) => (
+              <li key={s.label}>
+                <Link to={s.to} className={styles.start}>
+                  <span className={styles.startLabel}>{s.label}</span>
+                  <span className={styles.startNote}>{s.note}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
       </div>
     </header>
   );
@@ -171,28 +207,6 @@ function Choices() {
   );
 }
 
-function Situations() {
-  return (
-    <section className={styles.section} aria-labelledby="why-here">
-      <div className="container">
-        <Heading as="h2" id="why-here">
-          Why you might be here
-        </Heading>
-        <ul className={styles.situations}>
-          {situations.map((s) => (
-            <li key={s.when}>
-              <p className={styles.situationWhen}>{s.when}.</p>
-              <p className={styles.situationThen}>
-                {s.then} <Link to={s.to}>{s.link}</Link>
-              </p>
-            </li>
-          ))}
-        </ul>
-      </div>
-    </section>
-  );
-}
-
 function Reference() {
   return (
     <section className={`${styles.section} ${styles.last}`} aria-labelledby="reference">
@@ -235,7 +249,6 @@ export default function Home(): ReactNode {
       <Hero />
       <main>
         <Choices />
-        <Situations />
         <Reference />
       </main>
     </Layout>
