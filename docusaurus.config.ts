@@ -2,6 +2,7 @@ import {themes as prismThemes} from 'prism-react-renderer';
 import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 import rehypeTableLabels from './src/plugins/rehype-table-labels.mjs';
+import structuredDataCheck from './src/plugins/structured-data-check.mjs';
 
 const config: Config = {
   title: 'PQC Handbook',
@@ -73,6 +74,8 @@ const config: Config = {
       } satisfies Preset.Options,
     ],
   ],
+  // Fails the build on slashless page URLs in JSON-LD (src/lib/structuredData.ts).
+  plugins: [structuredDataCheck],
   stylesheets: [
     'https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Source+Code+Pro:wght@500&display=swap',
   ],
