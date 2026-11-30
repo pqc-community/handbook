@@ -88,6 +88,12 @@
   padding-left: 1.1rem;
 }
 
+/* The hero is Deep Teal in both themes, so its links use Primary Cyan, not Link Teal. */
+.facts a {
+  color: var(--ifm-color-primary);
+  text-decoration: underline;
+}
+
 .facts li::before {
   content: '✓';
   position: absolute;

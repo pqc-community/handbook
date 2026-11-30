@@ -15,14 +15,23 @@ const firstLessons = [
   {title: 'Quantum threat', to: '/learn/quantum-threat/'},
 ];
 
-// What the handbook is, shown beside the hero's two ways in. Keep each line a fact a reader
-// can check and a reason to rely on the handbook; the About-style questions (who maintains
-// it) belong elsewhere. The limit is not a tick: it sits under the list as a hand-off to
-// the risk owner (purpose-and-positioning.md, Limit).
-const facts = [
-  'Free and open source (CC BY-SA)',
-  'No product, sign-up, or advertising',
-  'Built mainly from national authorities’ and standards bodies’ publications',
+// What the handbook is, shown beside the hero's two ways in. Community comes first: the
+// handbook is community-based, and the line links to how to take part. Keep each line a
+// reason to rely on the handbook; the About-style questions (who maintains it) belong
+// elsewhere. The limit is not a tick: it sits under the list as a hand-off to the risk
+// owner (purpose-and-positioning.md, Limit).
+const contributeUrl = 'https://github.com/pqc-community/handbook/blob/main/CONTRIBUTING.md';
+const facts: {key: string; content: ReactNode}[] = [
+  {
+    key: 'community',
+    content: (
+      <>
+        Community-based and open source (CC BY-SA): <Link to={contributeUrl}>anyone can contribute</Link>
+      </>
+    ),
+  },
+  {key: 'no-sales', content: 'No product, sign-up, or advertising'},
+  {key: 'sources', content: 'Built mainly from national authorities’ and standards bodies’ publications'},
 ];
 
 // Why people arrive, each with where to go and one line under it. Keep it to six rows;
@@ -124,7 +133,7 @@ function Hero() {
           </div>
           <ul className={styles.facts}>
             {facts.map((fact) => (
-              <li key={fact}>{fact}</li>
+              <li key={fact.key}>{fact.content}</li>
             ))}
           </ul>
           <p className={styles.heroScope}>

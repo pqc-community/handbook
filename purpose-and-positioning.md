@@ -6,7 +6,7 @@ Mission, audience, editorial stance, sister-site boundaries, and scope exclusion
 
 **Practical, source-backed guidance for planning, prioritizing, and evidencing a post-quantum cryptography migration.**
 
-A vendor-neutral handbook (`https://pqchandbook.com`) for security, engineering, product, procurement, and risk professionals transitioning public-key cryptography to post-quantum standards without in-house cryptographers.
+A community-based, vendor-neutral handbook (`https://pqchandbook.com`), open for anyone to correct and extend, for security, engineering, product, procurement, and risk professionals transitioning public-key cryptography to post-quantum standards without in-house cryptographers.
 
 - **Promise**: A reader journey that starts with four questions, gives every organization short core actions and a program only when it needs one, with repeatable practices, sourced authority positions, and downloadable records so leads can plan, prioritize, and evidence a migration. The journey is specified in [reader-journey.md](./reader-journey.md).
 - **Limit**: Not a formal risk assessment, and not a substitute for specialist cryptography advice on large bespoke estates, CNI, or regulated systems. Pages surface this boundary and route hard cases to the organization's risk owner, sector authority, or specialist.

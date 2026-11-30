@@ -149,7 +149,8 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} PQC Handbook contributors. Licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.`,
+      // The handbook is community-based: the line on every page says so and links to how to take part.
+      copyright: `Copyright © ${new Date().getFullYear()} PQC Handbook contributors. A community-based handbook, licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. <a href="https://github.com/pqc-community/handbook/blob/main/CONTRIBUTING.md">Contribute on GitHub</a>.`,
     },
     prism: {theme: prismThemes.github, darkTheme: prismThemes.dracula},
     mermaid: {
