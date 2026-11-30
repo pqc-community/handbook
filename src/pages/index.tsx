@@ -30,7 +30,8 @@ const facts: {key: string; content: ReactNode}[] = [
       </>
     ),
   },
-  {key: 'no-sales', content: 'No product, sign-up, or advertising'},
+  // Who it serves, not who makes it: open source alone does not rule out a vendor behind it.
+  {key: 'vendor-neutral', content: 'Vendor-neutral: no product, sign-up, or advertising'},
   {key: 'sources', content: 'Built mainly from national authorities’ and standards bodies’ publications'},
 ];
 
