@@ -12,7 +12,7 @@ On July 29, 2026, the team behind HAWK, one of nine third-round candidates in [N
 
 ## What happened
 
-On July 28, Anthropic [reported](https://www.anthropic.com/research/discovering-cryptographic-weaknesses) that one of its researchers, working with its AI model, had reduced the estimated cost of recovering a HAWK-256 key from about 2<sup>64</sup> to 2<sup>38</sup> operations. The attack still takes exponential time, and Anthropic states that it has no practical impact on today's systems because HAWK was not in production use. The next day the HAWK team announced on its site that it had withdrawn HAWK from NIST's process because of the attack and that HAWK should not be used. Eight candidates remain in the third round that [NIST IR 8610](/standards/post-quantum/nist-ir-8610/) began in May.
+On July 28, Anthropic [reported](https://www.anthropic.com/research/discovering-cryptographic-weaknesses) that one of its researchers, working with its AI model, had reduced the estimated cost of recovering a key for HAWK-256, a small parameter set of HAWK, from about 2<sup>64</sup> to 2<sup>38</sup> operations. The attack still takes exponential time, and Anthropic states that it has no practical impact on today's systems because HAWK was not in production use. The next day the HAWK team announced on its site that it had withdrawn HAWK from NIST's process because of the attack and that HAWK should not be used. Eight candidates remain in the third round that [NIST IR 8610](/standards/post-quantum/nist-ir-8610/) began in May.
 
 ## What it does not change
 
@@ -26,7 +26,7 @@ If you follow the [core actions](/plan/core-actions/), nothing changes: a suppli
 
 - NIST, Round 3 Additional Signatures. [NIST project page](https://csrc.nist.gov/projects/pqc-dig-sig/round-3-additional-signatures)
 - NIST, Status Report on the Second Round of the Additional Digital Signature Schemes for the NIST Post-Quantum Cryptography Standardization Process, NIST IR 8610, May 14, 2026. [Publication page (HTML)](https://csrc.nist.gov/pubs/ir/8610/final)
-- HAWK submission team, Hawk is withdrawn from NIST's ongoing additional signature scheme standardisation process, July 29, 2026. [HAWK site](https://hawk-sign.info/)
+- HAWK submission team, HAWK is withdrawn, July 29, 2026. [HAWK site](https://hawk-sign.info/)
 - Anthropic, Discovering cryptographic weaknesses with Claude, July 28, 2026. [Research post](https://www.anthropic.com/research/discovering-cryptographic-weaknesses)
 
 ## Related pages

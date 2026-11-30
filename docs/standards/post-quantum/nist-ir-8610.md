@@ -39,7 +39,7 @@ Approved post-quantum signatures today are [FIPS 204](/standards/post-quantum/fi
 - NIST, Status Report on the First Round of the Additional Digital Signature Schemes for the NIST Post-Quantum Cryptography Standardization Process, NIST IR 8528, October 24, 2024. [NIST IR 8528 publication page](https://csrc.nist.gov/pubs/ir/8528/final)
 - NIST, Transition to Post-Quantum Cryptography Standards, NIST IR 8547, October 2026. [NIST IR 8547 (PDF)](https://doi.org/10.6028/NIST.IR.8547)
 - NIST, Round 3 Additional Signatures. [NIST project page](https://csrc.nist.gov/projects/pqc-dig-sig/round-3-additional-signatures)
-- HAWK submission team, Hawk is withdrawn from NIST's ongoing additional signature scheme standardisation process, July 29, 2026. [HAWK site](https://hawk-sign.info/)
+- HAWK submission team, HAWK is withdrawn, July 29, 2026. [HAWK site](https://hawk-sign.info/)
 
 ## Related pages
 
