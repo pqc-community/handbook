@@ -26,6 +26,12 @@ Plan signature migration with the published standards: ML-DSA in [FIPS 204](/sta
 
 The third round is better read as a reason to keep systems able to change algorithm again. If a scheme with smaller signatures is standardized later, systems whose algorithm choice sits in configuration rather than code will be able to adopt it without a redesign. [Keep the ability to change again](/plan/program/changing-algorithms-again/) explains how to build that into a program, and the [register](/templates/records/register/) is where to record which signature algorithm each system uses today.
 
+:::note[Later update]
+
+On July 29, 2026, the HAWK submission team withdrew HAWK from the third round after a new attack, leaving eight candidates; see [HAWK withdrawn from NIST's signature on-ramp](/news/2026/hawk-withdrawn/).
+
+:::
+
 ## Sources
 
 - NIST, Status Report on the Second Round of the Additional Digital Signature Schemes for the NIST Post-Quantum Cryptography Standardization Process, NIST IR 8610, May 14, 2026. [Publication page (HTML)](https://csrc.nist.gov/pubs/ir/8610/final), [Report (PDF)](https://doi.org/10.6028/NIST.IR.8610)

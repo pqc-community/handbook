@@ -6,7 +6,7 @@ description: What a cryptographically relevant quantum computer would break, why
 displayed_sidebar: learnSidebar
 ---
 
-Quantum computers are not faster versions of today's computers. For most tasks they offer no advantage. For a few specific mathematical problems, though, known quantum algorithms are dramatically better than any known classical method, and two of those problems happen to underpin today's public-key cryptography. This lesson explains what is threatened, what is not, and why the risk to some data starts before such a machine exists.
+Quantum computers are not faster versions of today's computers. For most tasks they offer no advantage. For a few specific mathematical problems, though, known quantum algorithms are dramatically better than any known classical method, and two of those problems happen to underpin today's public-key cryptography. This lesson explains what is threatened, what is not, and why the risk to some data starts before such a machine exists. Faster classical attacks, including those found with AI, and flaws in the code that implements cryptography are different failures with different fixes, which [What AI changes for cryptography](/learn/explainers/ai-and-cryptography/) explains.
 
 ## What would be broken
 

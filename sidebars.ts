@@ -56,6 +56,7 @@ const sidebars: SidebarsConfig = {
         'learn/explainers/keys',
         'learn/explainers/signature-dependencies',
         'learn/explainers/quantum-computers',
+        'learn/explainers/ai-and-cryptography',
         'learn/explainers/when-to-start',
         'learn/explainers/forward-secrecy',
         'learn/explainers/kem',

@@ -214,6 +214,10 @@ The person, service, or device that acts on the result of a signature or certifi
 
 A check the device cannot replace later. The case that matters is a verifier that cannot be updated in the field, on a device that will stay in use. A new signature algorithm cannot be introduced there after deployment, so the root is recorded before the product is locked, and long-lived roots come before the signature choice. See [Firmware and secure boot](/technology-options/firmware-secure-boot/).
 
+## Side channel
+
+Information that leaks from how an implementation runs, such as its timing, power use, or electromagnetic emissions, rather than from the algorithm's mathematics. Side channels are implementation flaws: a correct algorithm can still leak its key through one, and the fix is a patched or hardened implementation, not a new algorithm. See [What AI changes for cryptography](/learn/explainers/ai-and-cryptography/).
+
 ## SLH-DSA (Stateless Hash-Based Digital Signature Algorithm)
 
 NIST's stateless hash-based digital signature algorithm in [FIPS 205](https://csrc.nist.gov/pubs/fips/205/final), which signs as ML-DSA in [FIPS 204](https://csrc.nist.gov/pubs/fips/204/final) does, with the hash-based design as the difference. It is the stateless scheme to record when a stateful hash-based scheme is not appropriate, and it does not establish a shared secret. See [Algorithms](/learn/algorithms/) and [Firmware and secure boot](/technology-options/firmware-secure-boot/).

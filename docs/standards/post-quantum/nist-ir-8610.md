@@ -25,6 +25,7 @@ IR 8610 is an informative report from the National Institute of Standards and Te
 | --- | --- |
 | <time dateTime="2024-10-24">2024&#8209;10&#8209;24</time> | NIST published the first-round report, [NIST IR 8528](/standards/post-quantum/nist-ir-8528/), advancing 14 candidates to the second round. |
 | <time dateTime="2026-05-14">2026&#8209;05&#8209;14</time> | NIST published IR 8610 as final, advancing nine candidates to the third round. |
+| <time dateTime="2026-07-29">2026&#8209;07&#8209;29</time> | The HAWK submission team withdrew HAWK from the process after a new attack, leaving eight third-round candidates. |
 
 ## Relationship with other standards
 
@@ -37,6 +38,8 @@ Approved post-quantum signatures today are [FIPS 204](/standards/post-quantum/fi
 - NIST, Status Report on the Second Round of the Additional Digital Signature Schemes for the NIST Post-Quantum Cryptography Standardization Process, NIST IR 8610, May 14, 2026. [NIST IR 8610 publication page](https://csrc.nist.gov/pubs/ir/8610/final), [NIST IR 8610 (PDF)](https://doi.org/10.6028/NIST.IR.8610)
 - NIST, Status Report on the First Round of the Additional Digital Signature Schemes for the NIST Post-Quantum Cryptography Standardization Process, NIST IR 8528, October 24, 2024. [NIST IR 8528 publication page](https://csrc.nist.gov/pubs/ir/8528/final)
 - NIST, Transition to Post-Quantum Cryptography Standards, NIST IR 8547, October 2026. [NIST IR 8547 (PDF)](https://doi.org/10.6028/NIST.IR.8547)
+- NIST, Round 3 Additional Signatures. [NIST project page](https://csrc.nist.gov/projects/pqc-dig-sig/round-3-additional-signatures)
+- HAWK submission team, Hawk is withdrawn from NIST's ongoing additional signature scheme standardisation process, July 29, 2026. [HAWK site](https://hawk-sign.info/)
 
 ## Related pages
 

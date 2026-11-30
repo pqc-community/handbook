@@ -89,6 +89,7 @@ Homepage (/) — Find which plan you need or Learn the basics, and start from wh
 /learn/
 /learn/algorithms/
 /learn/crypto-agility/
+/learn/explainers/ai-and-cryptography/
 /learn/explainers/choosing-a-library/
 /learn/explainers/forward-secrecy/
 /learn/explainers/hash-based-signatures/

@@ -66,6 +66,7 @@ Optional explainers expand one distinction each. Read them when a lesson leaves 
 - [What the keys actually do](/learn/explainers/keys/) — which key does which job in each scheme.
 - [Why signatures affect more than the signer](/learn/explainers/signature-dependencies/) — everyone who must move together when a signature algorithm changes.
 - [What a quantum computer changes](/learn/explainers/quantum-computers/) — Shor and Grover side by side, and when harm can occur.
+- [What AI changes for cryptography](/learn/explainers/ai-and-cryptography/) — AI-found flaws and classical attacks, how they differ from the quantum threat, and what to do.
 - [When to start: Mosca's inequality](/learn/explainers/when-to-start/) — data lifetime plus migration time against the arrival of a quantum computer.
 - [Forward secrecy and recorded traffic](/learn/explainers/forward-secrecy/) — why ephemeral keys do not stop harvest-now, decrypt-later.
 - [What a KEM is](/learn/explainers/kem/) — encapsulation, decapsulation, and how KEMs differ from Diffie–Hellman.
