@@ -6,7 +6,7 @@ description: "Four questions decide which post-quantum migration plan you need: 
 displayed_sidebar: journeySidebar
 ---
 
-Post-quantum cryptography replaces the public-key methods that a future quantum computer could break, so every organization needs a migration plan. For many organizations the plan is short, because suppliers make the changes and you follow the [core actions](/plan/core-actions/). Four questions decide whether your plan also needs a [program](/plan/program/).
+Post-quantum cryptography replaces the public-key methods that a large enough quantum computer would break, so every organization needs a migration plan. For many organizations the plan is short, because suppliers make the changes and you follow the [core actions](/plan/core-actions/). Four questions decide whether your plan also needs a [program](/plan/program/).
 
 ## Four questions
 

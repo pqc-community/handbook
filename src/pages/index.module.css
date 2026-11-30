@@ -3,7 +3,7 @@
 
 /* Hero: two columns. On the left, the site name as a small label, the plan promise as
    the heading, one paragraph on why and what the work is, the two ways in as two equal
-   buttons, and four checkable facts. On the right, the situations readers arrive with, so
+   buttons, three checkable facts, and the scope line. On the right, the situations readers arrive with, so
    a first action is on the first screen. The hero is Deep Teal in both themes. */
 .heroGrid {
   display: grid;
@@ -94,6 +94,15 @@
   left: 0;
   color: var(--ifm-color-primary);
   font-weight: 700;
+}
+
+/* The limit: a quiet line under the facts, not a tick, because it is a hand-off rather
+   than a benefit. */
+.heroScope {
+  font-size: 0.9rem;
+  max-width: 34rem;
+  margin: 0.75rem 0 0;
+  opacity: 0.85;
 }
 
 /* Start from what brought you here: one linked row per situation, the situation in bold

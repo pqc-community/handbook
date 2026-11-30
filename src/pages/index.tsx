@@ -15,13 +15,14 @@ const firstLessons = [
   {title: 'Quantum threat', to: '/learn/quantum-threat/'},
 ];
 
-// What the handbook is and is not, shown beside the hero's two ways in. Keep each line a
-// fact a reader can check; the About-style questions (who maintains it) belong elsewhere.
+// What the handbook is, shown beside the hero's two ways in. Keep each line a fact a reader
+// can check and a reason to rely on the handbook; the About-style questions (who maintains
+// it) belong elsewhere. The limit is not a tick: it sits under the list as a hand-off to
+// the risk owner (purpose-and-positioning.md, Limit).
 const facts = [
   'Free and open source (CC BY-SA)',
   'No product, sign-up, or advertising',
   'Built mainly from national authorities’ and standards bodies’ publications',
-  'Not a formal risk assessment',
 ];
 
 // Why people arrive, each with where to go and one line under it. Keep it to six rows;
@@ -109,9 +110,9 @@ function Hero() {
             Every organization needs a post-quantum migration plan.
           </Heading>
           <p className={styles.heroLead}>
-            A future quantum computer could break the public-key cryptography in use today. For many organizations,
-            suppliers make the changes and the plan is a short list of core actions. Some also need a migration
-            program.
+            A large enough quantum computer will break the public-key cryptography in use today, though when one will
+            exist is uncertain. For many organizations, suppliers make the changes and the plan is a short list of core
+            actions. Some also need a migration program.
           </p>
           <div className={styles.heroActions}>
             <Link className={`button button--lg ${styles.heroButton}`} to="/plan/">
@@ -126,6 +127,9 @@ function Hero() {
               <li key={fact}>{fact}</li>
             ))}
           </ul>
+          <p className={styles.heroScope}>
+            A planning guide, not a formal risk assessment: decisions on risk stay with your organization’s risk owner.
+          </p>
         </div>
         <nav className={styles.starts} aria-labelledby="start-from">
           <p className={styles.startsTitle} id="start-from">
