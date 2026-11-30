@@ -32,7 +32,7 @@ const facts: {key: string; content: ReactNode}[] = [
   },
   // Who it serves, not who makes it: open source alone does not rule out a vendor behind it.
   {key: 'vendor-neutral', content: 'Vendor-neutral: no product, sign-up, or advertising'},
-  {key: 'sources', content: 'Built mainly from national authorities’ and standards bodies’ publications'},
+  {key: 'sources', content: 'Built on national authorities’ and standards bodies’ publications'},
 ];
 
 // Why people arrive, each with where to go and one line under it. Keep it to six rows;
