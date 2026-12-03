@@ -25,6 +25,8 @@ NCSC published version 1.0 on March 20, 2025, and the page records the same date
 | --- | --- |
 | <time dateTime="2024-08-14">2024&#8209;08&#8209;14</time> | NCSC published version 2.0 of its whitepaper Next steps in preparing for post-quantum cryptography. |
 | <time dateTime="2025-03-20">2025&#8209;03&#8209;20</time> | NCSC published version 1.0 of Timelines for migration to post-quantum cryptography. |
+| <time dateTime="2026-12-01">2026&#8209;12&#8209;01</time> | NCSC said recent lattice research does not threaten ML-KEM or ML-DSA and that its advice to organizations is unchanged. |
+| <time dateTime="2026-12-02">2026&#8209;12&#8209;02</time> | NCSC's chief executive said the NSA's advisory of the same day reflects the importance of NCSC's advice, that organizations with high-value data, critical systems or complex technical dependencies should be working towards its timelines, with a focus on completing the highest-priority actions by January 1, 2031. |
 | <time dateTime="2028">2028</time> | NCSC milestone: by 2028, define migration goals, carry out full discovery and build an initial migration plan. |
 | <time dateTime="2031">2031</time> | NCSC milestone: by 2031, carry out early, highest-priority migration activities and refine the roadmap. |
 | <time dateTime="2035">2035</time> | NCSC milestone: by 2035, complete migration of all systems, services and products. |
@@ -35,10 +37,14 @@ These milestones apply to NCSC's stated audience, not to every organization ever
 
 The companion whitepaper, *Next steps in preparing for post-quantum cryptography*, version 2.0 of August 14, 2024, is written for system and risk owners in commercial enterprises, public sector organizations, and critical national infrastructure, and covers NCSC's broader position on preparing for post-quantum cryptography. NCSC's [Using TLS to protect data](https://www.ncsc.gov.uk/guidance/using-tls-to-protect-data) guidance (October 15, 2026) covers protocol configuration. For how NCSC's algorithm and hybrid positions compare with other authorities, see [National algorithm positions](/standards/national-algorithm-positions/).
 
+NCSC restated the timelines in two statements in December 2026. On December 1, its chief technology officer, Ollie Whitehouse, said that recent theoretical research on lattice cryptography "does not represent a threat" to ML-KEM or ML-DSA and that its advice "remains unchanged": organizations should keep preparing in line with the timelines, with a focus on 2031 for high-priority systems, plan the investment, and build cryptographic agility into systems they design and manage. On December 2, responding to the [NSA's advisory](/standards/national-algorithm-positions/cnsa-2-0/) of that day, its chief executive, Richard Horne, said the advisory reflects the importance of NCSC's advice that organizations with high-value data, critical systems or complex technical dependencies should be working towards the timelines, "with a particular focus on completing the highest priority actions by 1st January 2031", where the guidance gives only the year. He also recommended adopting NCSC's post-quantum TLS profiles and understanding cloud providers' plans, while saying that for most users and systems it remains important to improve overall cyber resilience while taking a measured approach to migration. Both are statements, not revisions of the guidance, which still records March 20, 2025, as its last review.
+
 ## Sources
 
 - UK NCSC, Timelines for migration to post-quantum cryptography, version 1.0, published and reviewed March 20, 2025. [Guidance page (HTML)](https://www.ncsc.gov.uk/guidance/pqc-migration-timelines)
 - UK NCSC, Next steps in preparing for post-quantum cryptography, whitepaper version 2.0, August 14, 2024. [Whitepaper (HTML)](https://www.ncsc.gov.uk/paper/next-steps-in-preparing-for-post-quantum-cryptography)
+- UK NCSC, NCSC statement on recent post-quantum cryptography research, December 1, 2026. [Statement (HTML)](https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research)
+- UK NCSC, NCSC advises urgent action on migration to post-quantum cryptography, December 2, 2026. [Statement (HTML)](https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography)
 - UK NCSC, Using TLS to protect data, October 15, 2026. [Guidance page (HTML)](https://www.ncsc.gov.uk/guidance/using-tls-to-protect-data)
 
 ## Related pages

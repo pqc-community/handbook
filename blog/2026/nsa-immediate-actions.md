@@ -37,12 +37,19 @@ CNSA 2.0 binds National Security Systems, and the NSA offers it as recommended g
 
 The six actions make a sound order for any program. They map onto the handbook's [inventory](/plan/program/inventory/) practice, the [TLS card](/technology-options/tls/#what-to-ask-or-test), which also explains how to check what each connection negotiates, the [PKI](/technology-options/pki/) and [code signing](/technology-options/code-signing/) cards, and [Work with suppliers](/plan/program/suppliers/). The NSA's emphasis on firmware signatures and roots of trust, and on getting them right at acquisition, matches the advice on the [firmware and secure boot card](/technology-options/firmware-secure-boot/): decide before the design freeze, because a verifier that cannot be updated keeps its algorithm for the device's life.
 
+:::note[Correction, December 3, 2026]
+
+This post contrasted the NSA's call to speed up with the NCSC's December 1 statement but missed the NCSC's direct response to the NSA, also published on December 2. In it, the NCSC's chief executive, Richard Horne, [said](https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography) that the NSA's advisory reflects the importance of the NCSC's advice that organizations with high-value data, critical systems or complex technical dependencies should be working towards its timelines, "with a particular focus on completing the highest priority actions by 1st January 2031". For those systems the two authorities' positions are closer than the comparison above suggests, though the NCSC still advises most users and systems to improve their overall cyber resilience and take a measured approach to migration; the NCSC's timelines and its statements are summarized on its [Standards page](/standards/migration-guides/ncsc-migration-timelines/).
+
+:::
+
 ## Sources
 
 - National Security Agency, NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems, press release, December 2, 2026. [Press release (HTML)](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
 - National Security Agency, Immediate Actions to Push Toward Post-Quantum, Cybersecurity Advisory PP-26-4956, December 2026, Version 1.0. [Advisory (PDF)](https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF)
 - National Security Agency, Commercial National Security Algorithm Suite 2.0 and Quantum Computing Frequently Asked Questions, Version 2.2, October 2026. [CNSA 2.0 FAQ (PDF)](https://media.defense.gov/2022/Sep/07/2003071836/-1/-1/0/CSI_CNSA_2.0_FAQ_.PDF)
 - UK National Cyber Security Centre, NCSC statement on recent post-quantum cryptography research, December 1, 2026. [Statement (HTML)](https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research)
+- UK National Cyber Security Centre, NCSC advises urgent action on migration to post-quantum cryptography, December 2, 2026. [Statement (HTML)](https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography)
 
 ## Related pages
 
