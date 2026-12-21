@@ -43,11 +43,18 @@ This post contrasted the NSA's call to speed up with the NCSC's December 1 state
 
 :::
 
+:::note[Later update]
+
+On December 5, 2026, Anthropic and OpenAI [said](https://www.anthropic.com/news/joint-statement-cryptography) that the weaknesses they had separately found in some widely used cryptography are the discoveries the US government referred to in its December 2 announcement. They did not name the algorithms, and said the findings are not an immediate threat to the public. On December 18, Germany's BSI and France's ANSSI advised moving from 256-bit to larger elliptic curves as an interim step, as [a later post](/news/2026/elliptic-curve-advice/) reports.
+
+:::
+
 ## Sources
 
 - National Security Agency, NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems, press release, December 2, 2026. [Press release (HTML)](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
 - National Security Agency, Immediate Actions to Push Toward Post-Quantum, Cybersecurity Advisory PP-26-4956, December 2026, Version 1.0. [Advisory (PDF)](https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF)
 - National Security Agency, Commercial National Security Algorithm Suite 2.0 and Quantum Computing Frequently Asked Questions, Version 2.2, October 2026. [CNSA 2.0 FAQ (PDF)](https://media.defense.gov/2022/Sep/07/2003071836/-1/-1/0/CSI_CNSA_2.0_FAQ_.PDF)
+- Anthropic and OpenAI, Joint statement on recent advances in cryptography, December 5, 2026. [Statement (HTML)](https://www.anthropic.com/news/joint-statement-cryptography)
 - UK National Cyber Security Centre, NCSC statement on recent post-quantum cryptography research, December 1, 2026. [Statement (HTML)](https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research)
 - UK National Cyber Security Centre, NCSC advises urgent action on migration to post-quantum cryptography, December 2, 2026. [Statement (HTML)](https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography)
 

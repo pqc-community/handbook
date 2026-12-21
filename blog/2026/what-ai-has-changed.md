@@ -37,6 +37,12 @@ The three kinds of failure need different responses, as [What AI changes for cry
 
 If you run a [program](/plan/program/) because you hold long-lived data, make devices with fixed keys, or build your own systems, record key sizes in the inventory and treat RSA below 2048 bits as a replacement. Where you use [hybrid key establishment](/learn/hybrid/), a session is designed to stay protected if either component algorithm holds; whether to use it follows the [hybrid rule](/technology-options/choosing/#the-hybrid-rule). A factoring break, if one were ever shown, would expose recorded traffic protected by RSA key transport and allow forged RSA signatures from then on, but it would not by itself break elliptic-curve methods, which rest on a different problem. If you make devices, take extra care choosing the library that checks firmware signatures in code that cannot be updated, because a flaw found there later cannot be patched. Because a break could arrive without warning, and data recorded before it cannot be protected afterwards, the sooner long-lived data moves to post-quantum key establishment and the sooner you can [change algorithms quickly](/plan/program/changing-algorithms-again/), the better placed you are. The dates you plan against still come from the [authorities that apply to you](/plan/#which-dates-apply-to-you).
 
+:::note[Later update]
+
+Results have since been published. On November 30, 2026, Anthropic released a [theoretical attack on lattices](/news/2026/lattice-attack-assessed/), the mathematics behind ML-KEM and ML-DSA. On December 5, Anthropic and OpenAI [said](https://www.anthropic.com/news/joint-statement-cryptography) they had separately found weaknesses in some widely used cryptography, without naming the algorithms. December also brought papers claiming faster attacks on elliptic curves, and on December 18 Germany's BSI and France's ANSSI [advised larger curves](/news/2026/elliptic-curve-advice/) as an interim step. None of this publicly breaks an algorithm at the sizes in use.
+
+:::
+
 ## Sources
 
 - NIST, Transitions: Recommendation for Transitioning the Use of Cryptographic Algorithms and Key Lengths, SP 800-131A Rev. 2, March 21, 2019. [SP 800-131A Rev. 2](https://doi.org/10.6028/NIST.SP.800-131Ar2)
@@ -45,6 +51,7 @@ If you run a [program](/plan/program/) because you hold long-lived data, make de
 - OpenSSL Project, OpenSSL Security Advisory, April 7, 2026. [Advisory (text)](https://openssl-library.org/news/secadv/20260407.txt)
 - Aisle, AISLE discovered 12 out of 12 OpenSSL vulnerabilities, company blog, January 26, 2026. [Blog post](https://aisle.com/blog/aisle-discovered-12-out-of-12-openssl-vulnerabilities)
 - Anthropic, Discovering cryptographic weaknesses with Claude, July 28, 2026. [Research post](https://www.anthropic.com/research/discovering-cryptographic-weaknesses)
+- Anthropic and OpenAI, Joint statement on recent advances in cryptography, December 5, 2026. [Statement (HTML)](https://www.anthropic.com/news/joint-statement-cryptography)
 - Google DeepMind, Modular Roots from a Restricted Oracle: Faster Affine Roots and a 1024-bit Computation, working paper, November 2026. [Paper (PDF)](https://storage.googleapis.com/deepmind-media/papers/Faster_Affine_Root_and_a_1024bit%20Computation.pdf)
 - Google DeepMind, Fan Factories: Multiple Number Fields in Factorization Factories and Batch NFS, working paper, November 5, 2026. [Paper (PDF)](https://storage.googleapis.com/deepmind-media/papers/Fan_Factories_Multiple_Number_Fields_in_Factorization_Factories_and_Batch_NFS.pdf)
 - Laura Shea, Miro Haller, Adam Suhl, Nadia Heninger and Emmanuel Thomé, Forging 1024-bit RSA signatures in nearly SNFS time, IACR ePrint 2026/2131, September 2026. [ePrint](https://eprint.iacr.org/2026/2131)
