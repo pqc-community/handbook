@@ -46,7 +46,7 @@ In this illustration, X + Y is 16 years and Z is 14, so the last data protected 
 
 **Y is usually longer than expected.** NIST IR 8547 (§1) observes that moving from algorithm standardization to full integration has historically taken 10 to 20 years; the EU roadmap estimates 5 to 10 years to migrate all relevant systems. Your Y depends on supplier release dates, hardware refresh cycles, and change windows — the subject of [Set dates and milestones](/plan/program/dates/).
 
-**Z is not knowable, so use a range.** The EU roadmap reports a BSI-commissioned study judging a capable machine likely within at most 16 years of 2024 (by 2040 or earlier), and possibly within 10. The Dutch handbook reports expert-survey estimates, with a conservative reading of 2040. These are inputs from named studies, not handbook predictions. A sensible approach is to test whether your conclusion changes across a plausible range of Z rather than pick a single year. Give the earlier end of that range real weight: published resource estimates have fallen since the BSI update. Google and Cloudflare have both set 2029 to finish migrating their own services, a target for their migration rather than an estimate of Z; [The quantum threat](/learn/quantum-threat/#what-remains-uncertain) explains why.
+**Z is not knowable, so use a range.** The EU roadmap reports a BSI-commissioned study judging a capable machine likely within at most 16 years of 2024 (by 2040 or earlier), and possibly within 10. The Dutch handbook reports expert-survey estimates, with a conservative reading of 2040. These are inputs from named studies, not handbook predictions. A sensible approach is to test whether your conclusion changes across a plausible range of Z rather than pick a single year. Give the earlier end of that range real weight: published resource estimates have fallen since the BSI update. Google has set 2029, and Cloudflare [2027](https://blog.cloudflare.com/project-quantum-leap/), to finish migrating their own services, targets for their migration rather than estimates of Z; [The quantum threat](/learn/quantum-threat/#what-remains-uncertain) explains why.
 
 ## A worked example
 
@@ -63,6 +63,7 @@ The fictional manufacturer in [Protect this first](/templates/examples/protect-t
 - NIST, Transition to Post-Quantum Cryptography Standards, NIST IR 8547, October 2026 (§1, §3). [NIST IR 8547](https://doi.org/10.6028/NIST.IR.8547)
 - EU NIS Cooperation Group PQC work stream, A Coordinated Implementation Roadmap for the Transition to Post-Quantum Cryptography, version 1.1, June 11, 2025 (§2, §4, §5). [EU roadmap](https://digital-strategy.ec.europa.eu/en/library/coordinated-implementation-roadmap-transition-post-quantum-cryptography)
 - AIVD, CWI, and TNO, The PQC Migration Handbook, second edition, December 2024 (migration planning, estimating Z). [Handbook](https://english.aivd.nl/site/binaries/site-content/collections/documents/2024/12/3/the-pqc-migration-handbook/The+PQC+Migration+Handbook+.pdf)
+- Cloudflare, Cloudflare will be fully post-quantum in 2027, December 3, 2026. [Cloudflare blog](https://blog.cloudflare.com/project-quantum-leap/)
 
 ## Related pages
 
