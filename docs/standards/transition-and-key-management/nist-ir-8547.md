@@ -25,6 +25,7 @@ NIST issued the report for federal agencies, technology providers, standards org
 | --- | --- |
 | <time dateTime="2024-11-12">2024&#8209;11&#8209;12</time> | NIST published the initial public draft of IR 8547 for comment. |
 | <time dateTime="2026-10-27">2026&#8209;10&#8209;27</time> | NIST published IR 8547 as a final report. |
+| <time dateTime="2026-12-03">2026&#8209;12&#8209;03</time> | NIST said it is assessing its quantum-vulnerable standards and will soon release a revised and more aggressive deprecation timeline. |
 | <time dateTime="2030">2030</time> | NIST schedule: quantum-vulnerable public-key algorithms in NIST standards are deprecated after 2030, at every security strength (§4, Tables 2 and 4). |
 | <time dateTime="2035">2035</time> | NIST schedule: quantum-vulnerable public-key algorithms are disallowed under NIST standards and guidelines after 2035 (§4, Tables 2 and 4). |
 
@@ -33,6 +34,8 @@ NIST issued the report for federal agencies, technology providers, standards org
 NIST will deprecate quantum-vulnerable public-key cryptography after 2030 and disallow its use under NIST standards and guidelines after 2035 (§4). The same dates apply at every security strength, for signatures (ECDSA, EdDSA and RSA in [FIPS 186-5](/standards/classical-public-key/fips-186-5/), Table 2) and for key establishment (finite-field and elliptic-curve Diffie-Hellman and MQV in [SP 800-56A](/standards/classical-public-key/sp-800-56a/), and RSA in [SP 800-56B](/standards/classical-public-key/sp-800-56b/), Table 4). The report says the 2030–2035 window accommodates lower-risk systems and legacy constraints, and that it does not alter earlier deadlines set elsewhere.
 
 The report records those earlier US federal deadlines. Under EO 14412 and M-26-15, federal high value assets and high-impact systems must adopt post-quantum key establishment by December 31, 2030, and post-quantum digital signatures by December 31, 2031; agencies must also support TLS 1.3 no later than January 2, 2030, as required by EO 14306 and M-26-15 (§4). These dates bind US federal agencies, not other organizations. Other authorities set their own timelines; see [Why migration timelines differ](/learn/explainers/why-timelines-differ/).
+
+The schedule is expected to change. On December 3, 2026, NIST [said](https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security) that it remains confident in its post-quantum standards, that it is assessing the adequacy of its quantum-vulnerable standards, and that it "will soon release a revised and more aggressive deprecation timeline". It gave no new dates, so the dates above stand until it does.
 
 ## Hybrid position
 
@@ -47,6 +50,7 @@ Key establishment and signatures carry different drivers. Harvest-now, decrypt-l
 ## Sources
 
 - NIST, Transition to Post-Quantum Cryptography Standards, NIST IR 8547, final October 27, 2026 (initial public draft November 12, 2024). [CSRC publication page](https://csrc.nist.gov/pubs/ir/8547/final) / [Full text (PDF)](https://doi.org/10.6028/NIST.IR.8547)
+- NIST, NIST Statement on Implications of Recent Research on Cryptographic Security, December 3, 2026. [Statement (HTML)](https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security)
 
 ## Related pages
 

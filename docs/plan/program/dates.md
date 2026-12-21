@@ -34,7 +34,7 @@ The register has an order and you need to turn it into dated, owned milestones, 
    - **production deployment** — when the change is live and checked in your environment;
    - **end of support** — when the supplier stops security fixes for the release you run now.
 4. **Record dependencies that can move a date** in the row's `next step`, and any fixed date in its `dates that apply`: a supplier release, a certificate authority, a hardware refresh, a contract renewal, or a product design freeze. A design freeze is a hard deadline: record its date and escalate when an option is still missing as it approaches.
-5. **Re-plan when a date moves.** Replace the superseded date, note why, and check whether a later milestone is now at risk. Authorities revise their timelines, and the handbook reports each revision in its [authority updates](/news/tags/authority-updates/) with the audience it applies to.
+5. **Re-plan when a date moves.** Replace the superseded date, note why, and check whether a later milestone is now at risk. NIST, for example, [said](https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security) on December 3, 2026, that it will soon release a more aggressive deprecation timeline than the one in IR 8547. Authorities revise their timelines, and the handbook reports each revision in its [authority updates](/news/tags/authority-updates/) with the audience it applies to.
 
 The NCSC's [timelines](/standards/migration-guides/ncsc-migration-timelines/) say that your plan will move as your suppliers evolve theirs. They ask organizations to build an initial migration plan by 2028 that identifies any requirement to migrate long-lived hardware roots of trust, and to carry out their early, highest-priority migration activities by 2031. The timelines are primarily aimed at large organizations, operators of critical national infrastructure, and companies with bespoke IT, though the NCSC says the core timelines are relevant to all organizations. NIST IR 8547, addressed to US federal agencies, technology providers, standards organizations, and validation laboratories, advises that devices unable to update signature verification in the field, if expected to remain in service once a cryptographically relevant quantum computer exists, should be designed to require quantum-resistant signatures on their executable code.
 
@@ -73,6 +73,7 @@ The plan records which dates apply; deciding whether a regulation or contract bi
 
 ## Sources
 
+- NIST, NIST Statement on Implications of Recent Research on Cryptographic Security, December 3, 2026. [Statement (HTML)](https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security)
 - UK National Cyber Security Centre, Timelines for migration to post-quantum cryptography, published and reviewed March 20, 2025. [NCSC guidance](https://www.ncsc.gov.uk/guidance/pqc-migration-timelines)
 - EU NIS Cooperation Group, A Coordinated Implementation Roadmap for the Transition to Post-Quantum Cryptography, version 1.1, June 11, 2025. [Roadmap (PDF)](https://ec.europa.eu/newsroom/dae/redirection/document/117507)
 - The White House, Executive Order 14412, Securing the Nation Against Advanced Cryptographic Attacks, June 22, 2026. [EO 14412](https://www.govinfo.gov/app/details/DCPD-202600417)

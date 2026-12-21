@@ -7,7 +7,7 @@ description: NIST classical signature, elliptic-curve and pair-wise key-establis
 
 These NIST publications specify the classical public-key cryptography in use today: RSA, which relies on integer factorization, and finite-field and elliptic-curve schemes, which rely on discrete logarithms. NIST IR 8547 identifies all of them as vulnerable to Shor's algorithm on a cryptanalytically relevant quantum computer, so they are what post-quantum standards replace. FIPS 186-5 is a Federal Information Processing Standard, whose applicability section says when it is mandatory for federal systems; the SPs are guidance and recommendations for US federal agencies. Others widely use all four as a reference.
 
-The schedule below is NIST's, for its own standards and guidelines, from [NIST IR 8547](/standards/transition-and-key-management/nist-ir-8547/) (Tables 2 and 4). It applies at every security strength. US federal high value assets and high-impact systems face earlier deadlines under [OMB M-26-15](/standards/us-government-requirements/omb-m-26-15/), and other authorities set their own dates; see [Why migration timelines differ](/learn/explainers/why-timelines-differ/).
+The schedule below is NIST's, for its own standards and guidelines, from [NIST IR 8547](/standards/transition-and-key-management/nist-ir-8547/) (Tables 2 and 4). It applies at every security strength. NIST [said](https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security) on December 3, 2026, that it will soon release a revised, more aggressive timeline, but it has given no new dates. US federal high value assets and high-impact systems face earlier deadlines under [OMB M-26-15](/standards/us-government-requirements/omb-m-26-15/), and other authorities set their own dates; see [Why migration timelines differ](/learn/explainers/why-timelines-differ/).
 
 | Family | Deprecated | Disallowed under NIST standards and guidelines |
 | --- | --- | --- |
@@ -38,6 +38,7 @@ The schedule below is NIST's, for its own standards and guidelines, from [NIST I
 
 ## Sources
 
+- NIST, NIST Statement on Implications of Recent Research on Cryptographic Security, December 3, 2026. [Statement (HTML)](https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security)
 - NIST, Transition to Post-Quantum Cryptography Standards, NIST IR 8547, October 2026. [CSRC publication page](https://csrc.nist.gov/pubs/ir/8547/final)
 - NIST, Digital Signature Standard (DSS), FIPS 186-5, February 2023. [CSRC publication page](https://csrc.nist.gov/pubs/fips/186-5/final)
 - NIST, SP 800-186, February 2023. [CSRC publication page](https://csrc.nist.gov/pubs/sp/800/186/final)

@@ -14,7 +14,7 @@ Post-quantum guidance is full of dates: 2028, 2029, 2030, 2031, 2035. They are e
 2. **For whom?** [NIST IR 8547](https://doi.org/10.6028/NIST.IR.8547) (October 2026, §4) sets 2030 for deprecating and 2035 for disallowing quantum-vulnerable public-key algorithms under NIST standards and guidelines. The same report records that US federal high-value assets and high-impact systems must adopt post-quantum key establishment by December 31, 2030, and signatures by December 31, 2031, under [Executive Order 14412](/standards/us-government-requirements/eo-14412/) and [OMB Memorandum M-26-15](/standards/us-government-requirements/omb-m-26-15/). The first is a standards horizon; the second binds named federal systems. Neither is a deadline for every organization, and a supplier's target binds only the supplier.
 3. **For which job?** Key-establishment and signature dates can differ, and so can their order. The US federal milestones put key establishment first; Google and Cloudflare have put authentication first for their own services.
 4. **Which milestone?** "Complete discovery", "build a plan", "carry out highest-priority activities", "complete migration", "deprecate", and "disallow" are different events. The verb matters as much as the year.
-5. **When was it set?** A date is a judgment made at a point in time, and it can change. NIST's final IR 8547 deprecates quantum-vulnerable public-key algorithms at every security strength after 2030, where its November 2024 draft applied that deprecation only at the 112-bit strength. The US federal deadlines above were set in June 2026. Note the version and date of each source you rely on.
+5. **When was it set?** A date is a judgment made at a point in time, and it can change. NIST's final IR 8547 deprecates quantum-vulnerable public-key algorithms at every security strength after 2030, where its November 2024 draft applied that deprecation only at the 112-bit strength. NIST [said](https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security) on December 3, 2026, that it will soon release a revised, more aggressive timeline, but it has given no new dates. The US federal deadlines above were set in June 2026. Note the version and date of each source you rely on.
 
 ## Three clocks
 
@@ -54,6 +54,7 @@ Continue with [Crypto-agility](/learn/crypto-agility/).
 ## Sources
 
 - NIST, Transition to Post-Quantum Cryptography Standards, NIST IR 8547, October 2026 (§1, §4, §4.2). [NIST IR 8547](https://doi.org/10.6028/NIST.IR.8547)
+- NIST, NIST Statement on Implications of Recent Research on Cryptographic Security, December 3, 2026. [Statement (HTML)](https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security)
 - NIST, Transition to Post-Quantum Cryptography Standards, NIST IR 8547 initial public draft, November 12, 2024 (superseded draft, cited for the change in schedule). [NIST IR 8547 draft](https://csrc.nist.gov/pubs/ir/8547/ipd)
 - The White House, Securing the Nation Against Advanced Cryptographic Attacks, EO 14412, signed June 22, 2026. [EO 14412](https://www.govinfo.gov/app/details/DCPD-202600417)
 - UK National Cyber Security Centre, Timelines for migration to post-quantum cryptography, published March 20, 2025. [UK NCSC timelines](https://www.ncsc.gov.uk/guidance/pqc-migration-timelines)
