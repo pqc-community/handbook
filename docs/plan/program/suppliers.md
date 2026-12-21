@@ -35,17 +35,19 @@ Ask tier 1 first and individually, and tier 2 in batches. Do not send tier 3 sup
 
 Use the handbook's single question set. Ask about key establishment and signatures separately, for a named product and version, and set the date you need an answer by.
 
-- **About the product:** which public-key algorithms does the product use today, for key establishment and for signatures, and where (connections, stored data, updates, firmware)? Are any keys or [trust anchors](/learn/glossary/#trust-anchor) fixed in hardware or firmware so that they cannot be replaced in the field?
+- **About the product:** which public-key algorithms does the product use today, for key establishment and for signatures, with which curves or key sizes, and where (connections, stored data, updates, firmware)? Are any keys or [trust anchors](/learn/glossary/#trust-anchor) fixed in hardware or firmware so that they cannot be replaced in the field?
 - **Key establishment:** which standards-based post-quantum or hybrid algorithm or scheme will the product support, from which release and on what date? Does it apply to every connection and to stored-data key wrapping, or only to some?
-- **Signatures and updates:** when will the product sign or verify with a post-quantum algorithm, for updates, certificates, or firmware? How will updates that change the algorithm be delivered and validated?
+- **Signatures and updates:** when will the product sign or verify with a post-quantum algorithm, for updates, certificates, or firmware? How will updates that change the algorithm be delivered and validated? Until then, does the product support signatures on curves of at least 384 bits, or RSA of at least 3072 bits, and from which release?
 - **Evidence and support:** what evidence will you provide: release notes, test results, or module validation? When does security support for our current release end?
+
+The last signature question reflects advice of December 18, 2026, from Germany's [BSI](https://www.bsi.bund.de/DE/Service-Navi/Presse/Alle-Meldungen-News/Meldungen/2026/KI-Modelle_Kryptografie_261215.html) and France's [ANSSI](https://cyber.gouv.fr/actualites/courbes-elliptiques-et-transition-post-quantique/). Both recommend curves of at least 384 bits, and ANSSI also RSA of at least 3072 bits, as an interim step where post-quantum cryptography will take longer. A larger classical key does not protect against a quantum computer and should not delay the migration, so treat a yes as a stopgap and still ask for the post-quantum date. For key establishment, ask for post-quantum or hybrid support rather than a larger curve.
 
 Record the question, the date asked, and the date the answer is due in the register row's next step. The [vendor questions guide](/standards/migration-guides/vendor-questions/) summarized in Standards gives a fuller set. The CISA, NSA, and NIST [Quantum-Readiness fact sheet](/standards/migration-guides/cisa-nsa-nist-fact-sheet/) (as of August 17, 2023) likewise encourages organizations to ask vendors about their quantum-readiness roadmaps.
 
 ### 3. Judge each answer, one row per job
 
-- `complete`: names the product, version, algorithm or scheme, and date in a document you can keep.
-- `vague`: gives a year or a promise without the algorithm or scheme, or without the product line.
+- `complete`: names the product, version, algorithm or scheme (with its curve or key size if it is classical), and date in a document you can keep.
+- `vague`: gives a year or a promise without the algorithm or scheme, or without the product line, or relies on a classical algorithm without giving its curve or key size.
 - `missing`: no answer by the answer-due date you set.
 - `concerning`: for example, a proprietary algorithm, no plan for an in-support product, or a refusal to say.
 
@@ -99,6 +101,8 @@ The register records what suppliers say; it does not validate their products. Va
 - CISA, NSA, and NIST, Quantum-Readiness: Migration to Post-Quantum Cryptography, as of August 17, 2023. [Fact sheet (PDF)](https://www.nccoe.nist.gov/sites/default/files/2023-08/quantum-readiness-fact-sheet.pdf)
 - CISA, Product Categories for Technologies That Use Post-Quantum Cryptography Standards, January 23, 2026. [CISA product categories](https://www.cisa.gov/resources-tools/resources/product-categories-technologies-use-post-quantum-cryptography-standards)
 - The White House, Executive Order 14412, Securing the Nation Against Advanced Cryptographic Attacks, June 22, 2026. [EO 14412](https://www.govinfo.gov/app/details/DCPD-202600417)
+- Federal Office for Information Security (BSI), Auswirkungen fortschrittlicher KI-Modelle auf Kryptografie, December 15, 2026, updated December 18, 2026 (in German). [BSI notice (HTML)](https://www.bsi.bund.de/DE/Service-Navi/Presse/Alle-Meldungen-News/Meldungen/2026/KI-Modelle_Kryptografie_261215.html)
+- ANSSI, Courbes elliptiques et transition post-quantique, December 18, 2026 (in French). [ANSSI notice (HTML)](https://cyber.gouv.fr/actualites/courbes-elliptiques-et-transition-post-quantique/)
 - UK NCSC, Timelines for migration to post-quantum cryptography, published and reviewed March 20, 2025. [Timelines](https://www.ncsc.gov.uk/guidance/pqc-migration-timelines)
 
 ## Related pages
